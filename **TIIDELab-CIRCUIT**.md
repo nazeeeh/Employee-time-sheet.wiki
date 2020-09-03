@@ -1,4 +1,4 @@
-** ** Welcome to the Employee-TIME-SHEET PROJECT wiki!*
+** ** Welcome to the EMPLOYEE-TIME-SHEET PROJECT wiki!*
 
 > `WEB-Pages`
 
