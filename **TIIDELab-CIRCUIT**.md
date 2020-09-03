@@ -12,7 +12,7 @@
 8. 404 Page
 9. Features Page
 
-> `Folder Structure`
+> `Folder-Structure`
 
 Root
    > index.html
