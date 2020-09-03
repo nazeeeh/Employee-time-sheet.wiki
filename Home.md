@@ -1,8 +1,15 @@
 ** ** Welcome to the Employee-time-sheet wiki!*
 
-WEB-Pages
+> `WEB-Pages`
 
 1. Landing Page
 2. About Page
 3. Pricing Services Page
 4. Contact Us Page
+5. Register Page
+6. Login Page
+7. Dashboard Page
+8. 404 Page
+9. Features Page
+
+
