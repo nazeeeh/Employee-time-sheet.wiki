@@ -14,14 +14,23 @@
 
 > `Folder-Structure`
 
-Root
-1.   > index.html
-     > assets/resources
-                       > css
-                       > img (All images used in the css styles)
-                       > js
-                       > img
-     > Contents
+Root  
+
+      |> index.html  
+
+      |> assets/resources  
+
+                       |> css  
+
+                       |> img (All images used in the css styles)  
+
+                       |> js  
+
+                       |> img  
+
+     |> Contents  
+     
+     |> Vendors
 
 
 
