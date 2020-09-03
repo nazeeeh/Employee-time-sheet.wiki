@@ -15,13 +15,13 @@
 > `Folder-Structure`
 
 Root
-   > index.html
-   > assets/resources
-           > css
-                > img (All images used in the css styles)
-           > js
-           > img
-   > Contents
+1.   > index.html
+     > assets/resources
+                       > css
+                       > img (All images used in the css styles)
+                       > js
+                       > img
+     > Contents
 
 
 
