@@ -12,4 +12,16 @@
 8. 404 Page
 9. Features Page
 
+> `Folder Structure`
+
+Root
+   > index.html
+   > assets/resources
+           > css
+                > img (All images used in the css styles)
+           > js
+           > img
+   > Contents
+
+
 
