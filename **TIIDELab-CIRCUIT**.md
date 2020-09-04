@@ -1,5 +1,10 @@
 ** ** Welcome to the EMPLOYEE-TIME-SHEET PROJECT wiki!*
 
+> `Project Color Scheme`
+1. background-color: orange or rgb(253, 95, 4)(preferred);
+2. color: #fff(preferred) or white;
+3. links: #fff;
+
 > `WEB-Pages`
 
 1. Landing Page
